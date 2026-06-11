@@ -14,7 +14,7 @@
 - 🌱 Learning **Machine Learning, System Design, and Cloud Technologies**
 - 👯 Looking to collaborate on **AI/ML and Full Stack Projects**
 - 💬 Ask me about **MERN Stack, React.js, Node.js, REST APIs, and AI Applications**
-- 📫 Reach me at: **kumari3103shobha@edunetmail.com**
+- 📫 Reach me at: **kumari3103shobha@gmail.com**
 - ⚡ Fun fact: **I love solving coding problems and building real-world products**
 
 ---
